@@ -1,0 +1,15 @@
+/* ================= 저학년 · 고학년 (추가) ================= */
+.lvchip{position:absolute;right:-30px;top:-34px;border:0;border-radius:30px;padding:8px 22px;font-family:var(--f-display);font-size:30px;
+  background:var(--leaf);color:#fff;box-shadow:0 6px 0 var(--leaf-d);transform:rotate(4deg);z-index:4}
+.lvchip.high{background:var(--grape);box-shadow:0 6px 0 #5638b0}
+.lvpick{display:flex;gap:40px;justify-content:center;margin:20px 0 10px}
+.lvpick button{width:420px;border:0;border-radius:40px;padding:26px 20px;font-family:var(--f-display);color:#fff;text-align:center;line-height:1.25}
+.lvpick button .ic{font-size:110px;display:block;line-height:1.1}
+.lvpick button .t{font-size:52px;display:block}
+.lvpick button .s{font-size:28px;display:block;opacity:.92;font-family:var(--f-body);margin-top:6px}
+.lvpick .low{background:var(--leaf);box-shadow:0 10px 0 var(--leaf-d)}
+.lvpick .high{background:var(--grape);box-shadow:0 10px 0 #5638b0}
+.lvpick button.on{outline:8px solid var(--sun);outline-offset:4px}
+.lvpick button:active{transform:translateY(6px)}
+.factbox{margin:0 auto 16px;max-width:960px;background:#eef7ff;border-radius:24px;padding:12px 24px;font-size:30px;line-height:1.45;text-align:left;color:var(--ink)}
+.factbox b{color:var(--ocean-d)}
